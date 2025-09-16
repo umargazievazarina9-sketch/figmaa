@@ -1,0 +1,90 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family:'MyFont', sans-serif;
+}
+
+@font-face {
+    font-family:'MyFont' ;
+    src: url('fonts/MyFont.https://fonts.google.com/specimen/Poiret+One?categoryFilters=Feeling:%2FExpressive%2FCalm');
+}
+
+.container {
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: center;
+    justify-content:space-evenly;
+
+}
+.card  {
+
+    align-items: center;
+width: 210px;
+height: 230px;
+background-color: rgb(255, 255, 255);
+padding: 10px;
+border-radius: 10px;
+position: relative;
+top:200px;
+
+display: flex;
+flex-direction: column;
+align-items: center;
+justify-content: center;
+text-align: center;
+
+
+}
+
+
+.header {
+    background-color:  #a522c3;
+background: linear-gradient(231deg, rgba(165, 34, 195, 1) 0%, rgba(83, 45, 253, 1) 100%);;
+height: 755px;
+width: 1420px;
+
+
+
+}
+
+.title {
+    position: relative;
+    top: 170px;
+    left: 200px;
+    text-align:left ;
+    color: white;
+
+}
+
+.box {
+    background-color: rgb(57, 117, 237);
+    height: 35px;
+    width: 170px;
+    border-radius: 8px;
+    color: white;
+
+    padding: 5px;
+    font-weight: 100;
+
+}
+
+
+
+
+.card hr {
+    width: 110%;
+    margin: 10px;
+}
+ 
+
+ .card h2 {
+    font-size:45px;
+    font-weight: bold;
+    padding-top: 10px;
+    color: rgb(57, 117, 237);
+ }
+
+ 
+
+ 
